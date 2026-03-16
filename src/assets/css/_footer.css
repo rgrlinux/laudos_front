@@ -1,0 +1,37 @@
+/* _footer.css */
+.main-footer {
+    width: 100%;
+    padding: var(--space-4);
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-rights {
+    text-align: left;
+    font-size: var(--fs-xs);
+    color: #64748b;
+}
+
+.footer-credits {
+    text-align: right;
+    font-size: var(--fs-xs);
+    color: #64748b;
+    line-height: 1.4;
+}
+
+/* RESPONSIVO (Padrão de Mercado) */
+@media (max-width: 768px) {
+    .main-footer {
+        flex-direction: column;
+        gap: var(--space-2);
+        text-align: center;
+    }
+
+    .footer-rights,
+    .footer-credits {
+        text-align: center;
+    }
+}

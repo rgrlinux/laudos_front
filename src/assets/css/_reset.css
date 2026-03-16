@@ -1,0 +1,22 @@
+/* _reset.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-main);
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    -webkit-font-smoothing: antialiased;
+}
+
+main {
+    flex: 1;
+    /* Faz o conteúdo crescer e empurrar o footer */
+    padding: var(--space-4);
+}

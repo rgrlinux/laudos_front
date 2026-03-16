@@ -1,0 +1,31 @@
+# Usuários & sistema
+user
+user-cog
+settings
+
+# Documentos & ações
+file-text
+download
+upload
+printer
+signature
+
+# Mídia & edição
+image
+pencil-line
+
+# Status & alertas
+circle-check
+circle-x
+triangle-alert
+
+# Equipamentos & medições
+factory
+wrench
+gauge
+
+# Busca & filtro
+search
+funnel
+# (se preferir o pictograma de lista, use "list-filter" no lugar de "funnel")
+list-filter

@@ -1,0 +1,97 @@
+/* Cores (tons de cinza) — ajuste se quiser */
+:root {
+    --icon-active: #2f2f2f;
+    /* ativo */
+    --icon-hover: #555555;
+    /* hover */
+    --icon-inactive: #bdbdbd;
+    /* inativo */
+    --icon-critical: #d80000;
+    /* vermelho HYDAC p/ críticos (opcional) */
+}
+
+/* Base dos ícones inline */
+.icon {
+    width: 18px;
+    height: 18px;
+    display: inline-block;
+    vertical-align: middle;
+    color: var(--icon-active);
+}
+
+.icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    /* alinhar com STROKE_WIDTH do script */
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Estados comuns */
+.icon--button {
+    color: var(--icon-active);
+}
+
+.icon--button:hover {
+    color: var(--icon-hover);
+}
+
+.icon--muted {
+    color: var(--icon-inactive);
+}
+
+.with-icon {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Botão compacto com ícone */
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: transparent;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    color: var(--icon-active);
+    transition: 140ms ease;
+}
+
+.icon-btn:hover {
+    color: var(--icon-hover);
+    border-color: rgba(0, 0, 0, 0.18);
+}
+
+.icon-btn:focus-visible {
+    outline: 2px solid var(--icon-hover);
+    outline-offset: 2px;
+}
+
+/* Badge "PDF" sobre o ícone */
+.icon-badged {
+    position: relative;
+    display: inline-block;
+}
+
+.icon-badged::after {
+    content: "PDF";
+    position: absolute;
+    right: -6px;
+    bottom: -4px;
+    background: var(--icon-active);
+    color: #fff;
+    font-size: 9px;
+    line-height: 1;
+    padding: 2px 3px;
+    border-radius: 3px;
+    letter-spacing: 0.2px;
+}
+
+.icon-btn:hover .icon-badged::after {
+    background: var(--icon-hover);
+}

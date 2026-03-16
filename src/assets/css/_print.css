@@ -1,0 +1,50 @@
+/* _print.css */
+@media print {
+    @page {
+        size: A4;
+        margin: 10mm;
+        /* Margem padrão de impressão */
+    }
+
+    /* Esconde elementos de navegação */
+    .main-header .user-icon,
+    .main-footer {
+        display: none !important;
+    }
+
+    body {
+        background: white !important;
+        font-size: 12pt;
+    }
+
+    /* Garante que o header (título) apareça no topo sem o sticky */
+    .main-header {
+        position: relative;
+        box-shadow: none;
+        border-bottom: 2px solid #000;
+    }
+
+    /* Evita quebras de linha dentro de elementos importantes (ex: tabelas de laudo) */
+    .report-card,
+    tr,
+    img {
+        page-break-inside: avoid;
+    }
+}
+
+/* _print.css */
+@media print {
+    :root {
+        /* No papel, 10pt a 12pt é o padrão de leitura confortável */
+        --fs-base: 11pt;
+        --fs-sm: 9pt;
+        --fs-xs: 8pt;
+        --fs-lg: 14pt;
+        --fs-xl: 18pt;
+    }
+
+    body {
+        color: #000;
+        /* Preto puro economiza toner e aumenta contraste */
+    }
+}

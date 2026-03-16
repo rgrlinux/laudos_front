@@ -1,0 +1,39 @@
+/* Header Fixo */
+.main-header {
+    position: sticky;
+    top: 0;
+    height: 60px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--space-4);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.header-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.user-icon {
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+/* Footer */
+.main-footer {
+    height: 50px;
+    background: #fff;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 var(--space-4);
+    font-size: 0.75rem;
+    color: #64748b;
+    text-align: right;
+}

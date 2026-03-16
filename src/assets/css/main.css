@@ -1,0 +1,17 @@
+/* 1. Definições e Resets (Base) */
+@import "./_variables.css";
+@import "./_reset.css";
+@import "./_typography.css";
+
+
+/* 2. Componentes de Layout (Estrutura) */
+@import "./_header.css";
+@import "./_footer.css";
+@import "./_layout.css";
+
+@import "./_icons.css";
+/* 3. Páginas ou Módulos Específicos */
+/* @import "./_laudos.css"; */
+
+/* 4. Overrides e Casos Especiais */
+@import "./_print.css";

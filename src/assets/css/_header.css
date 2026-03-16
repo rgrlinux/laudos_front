@@ -1,0 +1,27 @@
+/* _header.css */
+.main-header {
+    position: sticky;
+    top: 0;
+    height: 60px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--space-4);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
+}
+
+/* ... outros estilos do header ... */
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .header-logo {
+        font-size: var(--fs-base);
+    }
+
+    .header-title {
+        font-size: var(--fs-sm);
+        /* Título menor para não quebrar linha */
+    }
+}
